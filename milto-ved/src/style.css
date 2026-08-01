@@ -1,0 +1,37 @@
+@import 'tailwindcss';
+
+@theme {
+    --font-*: initial;
+    --font-body: 'Roboto';
+
+    --color-primary: #87C0DF;
+    --color-secondary: #365ADA;
+    --color-card: #F5F5F5;
+    --color-secondary-font: #245B99;
+    --color-accent: #EE760E;
+
+    --breakpoint-xxs: 380px;
+    --breakpoint-xs: 450px;
+    --breakpoint-s: 500px;
+    --breakpoint-sm: 576px;
+    --breakpoint-md: 768px;
+    --breakpoint-lg: 992px;
+    --breakpoint-xl: 1200px;
+    --breakpoint-xxl: 1500px;
+}
+
+.banner_image {
+    background-image: url('/images/main.jpg');
+}
+
+.banner_image_md {
+    background-image: url('/images/main_md.jpg');
+}
+
+.banner_image_md_top {
+    background-image: url('/images/banner_md_top.png');
+}
+
+.banner_image_md_bottom {
+    background-image: url('/images/banner_md_bottom.png');
+}
